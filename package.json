@@ -1,0 +1,37 @@
+{
+  "name": "speakfun-remote",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "npm install --ignore-scripts && npm --prefix frontend install",
+    "doctor": "bash scripts/doctor.sh",
+    "dev": "node scripts/dev.js",
+    "mock": "node scripts/mock-mac-server.js",
+    "web:dev": "npm --prefix frontend run dev",
+    "web:build": "npm --prefix frontend run build",
+    "build": "bash scripts/build-mac.sh",
+    "install:app": "bash scripts/install-mac.sh",
+    "dmg": "bash scripts/build-dmg.sh",
+    "deploy:site": "bash scripts/deploy-site.sh",
+    "stats": "bash scripts/stats.sh",
+    "mac:dev": "bash scripts/run-mac-dev.sh",
+    "test": "swift test --package-path mac",
+    "test:mac": "swift test --package-path mac",
+    "verify": "npm run test && npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shisongsong/SpeakFun.git"
+  },
+  "homepage": "https://speakfun.openanthropic.com/",
+  "bugs": {
+    "url": "https://github.com/shisongsong/SpeakFun/issues"
+  }
+}

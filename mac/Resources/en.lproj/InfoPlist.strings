@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "SpeakFun";
+"NSLocalNetworkUsageDescription" = "SpeakFun needs local network access so a phone on the same Wi-Fi can control this Mac.";

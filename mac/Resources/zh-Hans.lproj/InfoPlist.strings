@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "SpeakFun";
+"NSLocalNetworkUsageDescription" = "SpeakFun 需要监听局域网，让同一 Wi-Fi 下的手机连接并遥控这台 Mac。";

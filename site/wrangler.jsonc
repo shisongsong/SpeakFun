@@ -1,0 +1,27 @@
+{
+  "name": "speakfun-site",
+  "main": "./worker/index.js",
+  "compatibility_date": "2026-12-12",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "404-page"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "speakfun-stats",
+      "database_id": "478b0aad-84f4-4ef6-b16a-879b097bbe3c"
+    }
+  ],
+  "routes": [
+    {
+      "pattern": "speakfun.openanthropic.com",
+      "custom_domain": true
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

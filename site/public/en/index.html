@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>SpeakFun — Turn your phone into a wireless trackpad and keyboard for Mac</title>
+    <meta
+      name="description"
+      content="SpeakFun turns an iPhone or Android phone into a wireless trackpad, keyboard, and voice input for Mac. Scan a QR code on the same Wi-Fi. No phone app, no account, free and open source."
+    />
+    <meta name="author" content="SpeakFun contributors" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="theme-color" content="#F7F0E4" />
+    <meta name="color-scheme" content="light" />
+    <link rel="canonical" href="https://speakfun.openanthropic.com/en/" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="describedby" href="/llms.txt" type="text/plain" />
+    <link rel="alternate" hreflang="zh-CN" href="https://speakfun.openanthropic.com/" />
+    <link rel="alternate" hreflang="en" href="https://speakfun.openanthropic.com/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://speakfun.openanthropic.com/" />
+    <link rel="stylesheet" href="/styles.css" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SpeakFun" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:url" content="https://speakfun.openanthropic.com/en/" />
+    <meta property="og:title" content="SpeakFun — Your phone is the Mac remote" />
+    <meta
+      property="og:description"
+      content="Wireless trackpad, keyboard, and voice input. Scan a QR code on the same Wi-Fi. Free and open source."
+    />
+    <meta property="og:image" content="https://speakfun.openanthropic.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="SpeakFun phone remote interface" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SpeakFun — Your phone is the Mac remote" />
+    <meta
+      name="twitter:description"
+      content="Wireless trackpad, keyboard, and voice input. Scan a QR code on the same Wi-Fi."
+    />
+    <meta name="twitter:image" content="https://speakfun.openanthropic.com/og-image.png" />
+    <meta name="twitter:image:alt" content="SpeakFun phone remote interface" />
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "SpeakFun",
+      "alternateName": "SpeakFun Remote",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Remote Control",
+      "operatingSystem": "macOS 13 or later",
+      "softwareVersion": "2.0.0",
+      "downloadUrl": "https://speakfun.openanthropic.com/download/SpeakFun.dmg",
+      "url": "https://speakfun.openanthropic.com/en/",
+      "description": "Turn an iPhone or Android phone into a wireless trackpad, keyboard, and voice input for Mac over the local Wi-Fi. No phone app, no account, no cloud input.",
+      "inLanguage": [
+        "zh-CN",
+        "en"
+      ],
+      "isAccessibleForFree": true,
+      "license": "https://opensource.org/license/mit",
+            "codeRepository": "https://github.com/shisongsong/SpeakFun",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Wireless trackpad and scrolling",
+        "Phone keyboard input on Mac",
+        "System dictation",
+        "Automatic keyboard mode",
+        "Common shortcuts",
+        "Local sent history"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "SpeakFun contributors"
+      },
+      "screenshot": "https://speakfun.openanthropic.com/og-image.png",
+      "softwareHelp": "https://speakfun.openanthropic.com/#how",
+      "dateModified": "2026-12-12"
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to install SpeakFun and connect a phone",
+      "description": "Download the DMG, install the app, enable Accessibility, then scan the QR code from a phone on the same Wi-Fi.",
+      "totalTime": "PT3M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Download and install",
+          "text": "Download the SpeakFun DMG and drag SpeakFun into Applications."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "First open and permission",
+          "text": "Right-click Open on first launch and enable SpeakFun in System Settings > Privacy & Security > Accessibility."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Connect the phone",
+          "text": "Put the phone and Mac on the same Wi-Fi and scan the QR code in the Mac menu bar."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Start using it",
+          "text": "Use the trackpad, keyboard, dictation, and shortcuts from the phone browser."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need to install an app on my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The phone opens a page served by the Mac. Scanning the QR code takes you straight to the remote."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does SpeakFun upload my input?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Trackpad, keyboard, and voice input stay on the local Wi-Fi. The landing page only counts anonymous visits and downloads without storing IPs. Anonymous install stats are off by default and can be enabled from the Mac menu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the first launch require a right-click?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The current public build is not notarized with an Apple Developer ID. Right-click SpeakFun in Applications, choose Open, and confirm once. Future builds will be notarized."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it support Windows or Linux?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The host app currently supports macOS 13 or later. Windows and Linux hosts are planned but not implemented."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the pairing code stay valid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It is stored on the Mac and normally survives restarts, reinstalls, and upgrades. It only changes when you click Refresh pairing code in the menu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the phone is connected but cannot control the Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check that SpeakFun is enabled in System Settings > Privacy & Security > Accessibility and that both devices are on the same Wi-Fi. If it still fails, open 127.0.0.1:8765/__diag on the Mac and check trusted."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "name": "SpeakFun",
+      "url": "https://speakfun.openanthropic.com/en/",
+      "inLanguage": "en",
+      "description": "Turn an iPhone or Android phone into a wireless trackpad, keyboard, and voice input for Mac over the local Wi-Fi. No phone app, no account, no cloud input."
+    }
+  ]
+}</script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="nav">
+      <div class="container nav-inner">
+        <a class="brand" href="/en/" aria-label="SpeakFun home">
+          <img src="/icon.svg" alt="" width="34" height="34" />
+          <span>SpeakFun</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#features">Features</a>
+          <a href="#how">How it works</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a class="lang-link" href="/" hreflang="zh-CN" lang="zh-CN">中文</a>
+        <a class="button button--primary button--small" href="#download">Download</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">macOS 13+ · Free &amp; open source</p>
+            <h1>Your phone is the <span class="marker">Mac remote</span></h1>
+            <p class="lead">
+              Turn your phone into a wireless trackpad, keyboard, and voice input for Mac.
+              Scan a QR code on the same Wi-Fi. No phone app, no account, no cloud input.
+            </p>
+            <div class="hero-actions">
+              <a class="button button--primary" href="#download">
+                Download for macOS
+                <span aria-hidden="true">↓</span>
+              </a>
+              <a class="button button--ghost" href="#how">See how it works</a>
+            </div>
+            <p class="hero-note">
+              <span>Intel / Apple Silicon</span>
+              <span>No sign-up</span>
+              <span>MIT open source</span>
+            </p>
+          </div>
+
+          <div class="visual" aria-hidden="true">
+            <div class="float-chip float-chip--one">⌘</div>
+            <div class="float-note">Same Wi-Fi<br />scan &amp; connect</div>
+            <div class="phone">
+              <div class="phone-screen">
+                <div class="status-row">
+                  <span class="led"></span>
+                  <span>MacBook Pro</span>
+                  <span class="ping">8ms</span>
+                </div>
+                <div class="mini-tabs">
+                  <span class="active">Trackpad</span>
+                  <span>Keyboard</span>
+                </div>
+                <div class="mini-trackpad">
+                  <span class="trackpad-hint">TRACKPAD · 2F SCROLL</span>
+                </div>
+                <div class="mini-shortcuts">
+                  <span>⌘A Select</span>
+                  <span>⌘C Copy</span>
+                  <span>⌘V Paste</span>
+                  <span>⌘X Cut</span>
+                  <span>⌘Z Undo</span>
+                  <span>⌘⇧Z Redo</span>
+                </div>
+                <div class="mini-actions">
+                  <span>Left</span>
+                  <span>Right</span>
+                  <span>Drag</span>
+                  <span>Keys</span>
+                </div>
+              </div>
+            </div>
+            <div class="float-chip float-chip--two">⇧</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">One remote, every input</p>
+              <h2>Keep working when the mouse dies</h2>
+            </div>
+            <p>
+              Trackpad, keyboard, dictation, and shortcuts live in one phone page.
+              No account, no sync, no app install.
+            </p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature">
+              <div class="feature-icon">↖</div>
+              <h3>Full trackpad</h3>
+              <p>Move, tap, double-tap, press-and-drag, two-finger right-click and scroll, plus drag lock.</p>
+            </article>
+            <article class="feature">
+              <div class="feature-icon">⌨</div>
+              <h3>Keyboard and dictation</h3>
+              <p>Use your phone keyboard, or tap its microphone to dictate into the Mac text field.</p>
+            </article>
+            <article class="feature">
+              <div class="feature-icon">⌁</div>
+              <h3>Automatic keyboard</h3>
+              <p>When a text field gets focus on the Mac, the phone switches to keyboard mode.</p>
+            </article>
+            <article class="feature">
+              <div class="feature-icon">⌘</div>
+              <h3>Everyday shortcuts</h3>
+              <p>Select all, copy, paste, cut, undo, and redo without reaching for the keyboard.</p>
+            </article>
+            <article class="feature">
+              <div class="feature-icon">↺</div>
+              <h3>Sent history</h3>
+              <p>The last 50 messages sent with Enter stay on the phone and can be reviewed or cleared.</p>
+            </article>
+            <article class="feature">
+              <div class="feature-icon">◎</div>
+              <h3>Local by design</h3>
+              <p>The phone and Mac talk over WebSocket on the same Wi-Fi. No cloud relay.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="how">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Install &amp; connect</p>
+              <h2>Three steps to connect</h2>
+            </div>
+            <p>
+              The Mac runs a menu bar app; the phone opens a web page. Pair once and restarts or reinstalls usually keep working.
+            </p>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <div class="step-number">1</div>
+              <h3>Download and install</h3>
+              <p>Download the DMG and drag SpeakFun into Applications. On first launch, right-click and choose Open.</p>
+            </article>
+            <article class="step">
+              <div class="step-number">2</div>
+              <h3>Enable Accessibility</h3>
+              <p>Enable SpeakFun in System Settings > Privacy &amp; Security > Accessibility and allow incoming firewall connections.</p>
+            </article>
+            <article class="step">
+              <div class="step-number">3</div>
+              <h3>Scan and connect</h3>
+              <p>Put the phone and Mac on the same Wi-Fi and scan the menu bar QR code. The browser connects automatically.</p>
+            </article>
+          </div>
+          <p class="notice" style="margin-top: 18px">
+            The pairing code is stored on the Mac. It normally survives restarts, reinstalls, and upgrades; only Refresh pairing code changes it.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="privacy">
+        <div class="container privacy-grid">
+          <div class="privacy-card">
+            <p class="section-kicker" style="color: rgba(252, 248, 239, 0.55)">Privacy first</p>
+            <h2>Input stays on your Wi-Fi</h2>
+            <p>
+              SpeakFun has no account, no cloud sync, no database of your input, and no ad SDK.
+              Mouse, keyboard, and voice input travel only between the phone and the Mac.
+            </p>
+            <p>
+              The website counts anonymous visits and downloads without storing IP addresses or setting cookies.
+              Anonymous install stats are off by default and can be enabled from the Mac menu.
+            </p>
+          </div>
+          <ul class="privacy-list">
+            <li>No account, login, or cloud input.</li>
+            <li>The pairing code is used only on the local network.</li>
+            <li>Sent history stays in the phone browser.</li>
+            <li>Visit, download, and install counts are aggregate only.</li>
+            <li>Anonymous install stats can be turned off from the Mac menu.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Questions</p>
+              <h2>FAQ</h2>
+            </div>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>Do I need an app on my phone?</summary>
+              <p>No. The phone opens a page served by the Mac. Modern iOS Safari and Android Chrome work.</p>
+            </details>
+            <details>
+              <summary>Why do I need to right-click on first launch?</summary>
+              <p>The current public build is not notarized with an Apple Developer ID. Right-click SpeakFun in Applications, choose Open, and confirm once. Future builds will be notarized.</p>
+            </details>
+            <details>
+              <summary>Is my input uploaded?</summary>
+              <p>No. Input stays on the local Wi-Fi. The website counts anonymous visits and downloads without storing IP addresses; anonymous install stats are off by default.</p>
+            </details>
+            <details>
+              <summary>Does the pairing code change?</summary>
+              <p>It is stored on the Mac and normally survives restarts, reinstalls, and upgrades. It changes only when you click Refresh pairing code in the menu.</p>
+            </details>
+            <details>
+              <summary>Connected but no control?</summary>
+              <p>Check Accessibility permission and that both devices are on the same Wi-Fi. If needed, open <code>127.0.0.1:8765/__diag</code> on the Mac and verify <code>trusted</code> is <code>true</code>.</p>
+            </details>
+            <details>
+              <summary>Does it support Windows or Linux?</summary>
+              <p>The host app currently supports macOS 13 or later. Windows and Linux hosts are planned but not implemented.</p>
+            </details>
+            <details>
+              <summary>Dictation is not working</summary>
+              <p>Enable dictation in iPhone Settings > General > Keyboard, then tap the microphone on the phone keyboard, not inside the SpeakFun page.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="download">
+        <div class="container">
+          <div class="download-band">
+            <div>
+              <p class="section-kicker">Download for macOS</p>
+              <h2>Turn your phone into the remote</h2>
+              <p>For macOS 13 or later, Intel and Apple Silicon. Follow the three steps above after downloading.</p>
+            </div>
+            <div class="download-actions">
+              <a class="button button--primary" href="/download/SpeakFun.dmg" download>
+                Download SpeakFun.dmg
+                <span aria-hidden="true">↓</span>
+              </a>
+              <span class="download-meta">
+                v2.0.0 · about 500 KB · <a href="/download/SpeakFun.dmg.sha256">SHA-256</a>
+              </span>
+              <span class="download-meta">Not notarized: right-click → Open on first launch</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© <span data-year>2026</span> SpeakFun contributors · MIT</span>
+        <div class="footer-links">
+          <a href="/" hreflang="zh-CN" lang="zh-CN">中文</a>
+          <a href="https://github.com/shisongsong/SpeakFun" target="_blank" rel="noopener">GitHub</a>
+          <a href="/llms.txt">llms.txt</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

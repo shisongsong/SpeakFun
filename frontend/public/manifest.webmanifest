@@ -1,0 +1,18 @@
+{
+  "name": "SpeakFun Remote",
+  "short_name": "SpeakFun",
+  "description": "把手机变成 Mac 的无线触控板、键盘和语音输入器",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F0E4",
+  "theme_color": "#F7F0E4",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+# SpeakFun
+
+> SpeakFun turns a phone browser into a wireless trackpad, keyboard, and voice input for a Mac on the same Wi-Fi. It is free, open source, and keeps input on the local network.
+
+Canonical: https://speakfun.openanthropic.com/
+Languages: Simplified Chinese (default), English
+License: MIT
+Host platform: macOS 13 or later (Apple Silicon and Intel)
+Phone platforms: modern iOS Safari and Android Chrome
+Price: free
+
+## What it does
+
+- Trackpad: move, tap, double-click, drag, two-finger right-click, scroll, drag lock.
+- Keyboard: type with the phone keyboard; text appears at the Mac cursor.
+- Voice: use the phone keyboard microphone to dictate into the Mac.
+- Automatic keyboard: opens keyboard mode when a Mac text field gets focus.
+- Shortcuts: select all, copy, paste, cut, undo, redo.
+- Sent history: last 50 Enter-sent messages stored only on the phone.
+- Multiple phones can connect at once.
+
+## Download and install
+
+Download: https://speakfun.openanthropic.com/download/SpeakFun.dmg
+
+1. Open the DMG and drag SpeakFun into Applications.
+2. On first launch, right-click SpeakFun in Applications and choose Open, then Open again.
+3. Enable SpeakFun in System Settings > Privacy & Security > Accessibility.
+4. Allow incoming connections if the macOS firewall asks.
+5. Connect the phone and Mac to the same Wi-Fi and scan the QR code in the Mac menu bar.
+
+The current public build is not notarized with an Apple Developer ID. The right-click Open step is required once.
+
+## Pairing
+
+The Mac menu bar shows a QR code and a 6-digit pairing code. The code is stored locally and normally survives restarts, reinstalls, and upgrades. It changes only when the user clicks Refresh pairing code.
+
+## Privacy
+
+- Mouse, keyboard, and voice input stay on the local Wi-Fi.
+- No account, no cloud sync, no input database, no ad SDK.
+- Website visits and downloads are counted in aggregate without storing IPs or setting cookies.
+- Anonymous install stats are off by default and can be enabled from the Mac menu.
+- The Mac diagnostic endpoint /__diag is restricted to local loopback access.
+
+## Current limitations
+
+- The native host supports macOS only. Windows and Linux hosts are planned, not implemented.
+- The public DMG is not notarized yet.
+- The phone UI supports Simplified Chinese and English.
+
+## Source and releases
+
+Source: https://github.com/shisongsong/SpeakFun
+
+Release notes: https://github.com/shisongsong/SpeakFun/releases
+
+The license is MIT.

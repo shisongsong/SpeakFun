@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /stats
+Disallow: /stats.html
+Disallow: /downloads/
+
+Sitemap: https://speakfun.openanthropic.com/sitemap.xml
